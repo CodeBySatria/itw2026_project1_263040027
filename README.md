@@ -7,7 +7,7 @@
 - Live  : https://CodeBySatria/itw2026_project1_263040027/
 
 ## Deskripsi
-Penjelasan singkat tentang website ini.
+Web ini adalah Web portofolio saya.
 
 ## Desain- Palet warna : ...  (dan alasannya)- Font        
 : ...  (dan alasannya)
