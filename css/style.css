@@ -13,6 +13,38 @@
     --gray: #64748b;
 }
 
+/* HEADER */
+.header {
+    background-color: var(--white);
+    padding: 20px 50px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MENU NAVIGASI */
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+/* LINK NAVIGASI */
+.nav-menu a {
+    text-decoration: none;
+    color: var(--black);
+    font-weight: bold;
+}
+
+/* EFEK LINK */
+.nav-menu a:hover {
+    color: var(--blue);
+}
+
 /* PENGATURAN DASAR WEBSITE */
 body {
     font-family: Arial, sans-serif;
