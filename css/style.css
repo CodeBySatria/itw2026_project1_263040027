@@ -1,0 +1,22 @@
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WARNA WEBSITE */
+:root {
+    --blue: #2563eb;
+    --white: #ffffff;
+    --black: #1e293b;
+    --gray: #64748b;
+}
+
+/* PENGATURAN DASAR WEBSITE */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+}
