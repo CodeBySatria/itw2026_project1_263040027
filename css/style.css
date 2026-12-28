@@ -70,3 +70,58 @@ body {
     padding: 80px 50px;
     gap: 40px;
 }
+
+/* FOTO PROFIL */
+#home img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* JUDUL HERO */
+#home h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* DESKRIPSI HERO */
+#home p {
+    font-size: 16px;
+    color: var(--gray);
+    margin-bottom: 25px;
+    max-width: 550px;
+}
+
+/* TOMBOL HERO */
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* TOMBOL PERTAMA */
+.btn-primary {
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+/* TOMBOL KEDUA */
+.btn-secondary {
+    border: 2px solid var(--blue);
+    color: var(--blue);
+}
+
+/* EFEK HOVER TOMBOL */
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary:hover {
+    background-color: var(--blue);
+    color: var(--white);
+}
