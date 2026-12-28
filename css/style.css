@@ -184,3 +184,113 @@ body {
     color: var(--gray);
 }
 
+/* PROJECTS SECTION */
+#projects {
+    padding: 80px 50px;
+}
+
+/* JUDUL PROJECTS */
+#projects h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* CONTAINER PROJECTS */
+#projects div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* KARTU PROJECT */
+#projects article {
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* GAMBAR PROJECT */
+#projects img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* CONTACT SECTION */
+#contact {
+    padding: 80px 50px;
+}
+
+/* JUDUL CONTACT */
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* FORM CONTACT */
+#contact form {
+    max-width: 600px;
+}
+
+/* LABEL FORM */
+#contact label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* INPUT DAN TEXTAREA */
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* TOMBOL KIRIM */
+#contact button {
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* SOCIAL MEDIA */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* TOMBOL SOCIAL MEDIA */
+.social-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* EFEK HOVER */
+.social-links a:hover {
+    background-color: var(--blue);
+    color: var(--white);
+    transform: translateY(-3px);
+}
