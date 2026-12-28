@@ -146,3 +146,41 @@ body {
     color: var(--gray);
     max-width: 600px;
 }
+
+/* SKILLS SECTION */
+#skills {
+    padding: 80px 50px;
+}
+
+/* JUDUL SKILLS */
+#skills h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* CONTAINER SKILLS */
+#skills div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* KARTU SKILLS */
+#skills article {
+    padding: 25px;
+    background-color: #f8fafc;
+    border-radius: 8px;
+}
+
+/* JUDUL KARTU SKILLS */
+#skills article h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* DESKRIPSI KARTU SKILLS */
+#skills article p {
+    font-size: 15px;
+    color: var(--gray);
+}
+
