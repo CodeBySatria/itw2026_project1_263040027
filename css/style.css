@@ -125,3 +125,24 @@ body {
     background-color: var(--blue);
     color: var(--white);
 }
+
+/* ABOUT SECTION */
+#about {
+    padding: 80px 50px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* JUDUL ABOUT */
+#about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* DESKRIPSI ABOUT */
+#about p {
+    font-size: 16px;
+    color: var(--gray);
+    max-width: 600px;
+}
