@@ -1,3 +1,4 @@
+
 /* RESET CSS */
 * {
     margin: 0;
@@ -13,6 +14,14 @@
     --gray: #64748b;
 }
 
+/* PENGATURAN DASAR WEBSITE */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+}
+
 /* HEADER */
 .header {
     background-color: var(--white);
@@ -26,29 +35,38 @@
     align-items: center;
 }
 
-/* MENU NAVIGASI */
-.nav-menu {
-    display: flex;
-    gap: 30px;
-    list-style: none;
-}
-
-/* LINK NAVIGASI */
-.nav-menu a {
+/* LOGO */
+.logo {
     text-decoration: none;
-    color: var(--black);
+    color: var(--blue);
+    font-size: 24px;
     font-weight: bold;
 }
 
-/* EFEK LINK */
+/* MENU NAVBAR */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* LINK NAVBAR */
+.nav-menu a {
+    text-decoration: none;
+    color: var(--black);
+    font-size: 16px;
+}
+
+/* EFEK HOVER NAVBAR */
 .nav-menu a:hover {
     color: var(--blue);
 }
 
-/* PENGATURAN DASAR WEBSITE */
-body {
-    font-family: Arial, sans-serif;
-    background-color: var(--white);
-    color: var(--black);
-    line-height: 1.6;
+/* HERO SECTION */
+#home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 50px;
+    gap: 40px;
 }
