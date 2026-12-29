@@ -26,6 +26,9 @@ body {
 .header {
     background-color: var(--white);
     padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 /* NAVBAR */
@@ -76,7 +79,7 @@ body {
     width: 300px;
     height: 300px;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: 20px;
 }
 
 /* JUDUL HERO */
