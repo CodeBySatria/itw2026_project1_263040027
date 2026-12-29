@@ -256,6 +256,27 @@ body {
     border-radius: 5px;
 }
 
+/* CERTIFICATE SECTION */
+#certificate {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #f8fafc;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* JUDUL CERTIFICATE */
+#certificate h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* DESKRIPSI CERTIFICATE */
+#certificate p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
 /* CONTACT SECTION */
 #contact {
     padding: 80px 50px;
@@ -415,4 +436,12 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    /* RESPONSIVE CERTIFICATE */
+    #certificate {
+        padding: 50px 20px;
+    }
+
+    #certificate h2 {
+        font-size: 26px;
+    }
 }

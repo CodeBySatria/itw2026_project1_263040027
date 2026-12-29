@@ -190,10 +190,45 @@
                     </p>
                 </article>
 
+
+                <!-- Project 4 -->
+                <article>
+                    <img src="img/pengalaman_kerja.webp"
+                        alt="Preview project keempat">
+
+                    <h3>Magang</h3>
+
+                    <p>
+                            Pengalaman magang di PT Kereta Api Indonesia (KAI)
+                            sebagai IT Support, dengan tugas membantu pemeliharaan
+                            perangkat komputer, melakukan pengecekan dan penanganan
+                            masalah teknis, serta memberikan dukungan teknis untuk
+                            memastikan perangkat dan sistem teknologi informasi
+                            dapat beroperasi dengan baik.
+                    </p>
+                </article>
+
             </div>
 
         </section>
 
+        <!-- CERTIFICATE SECTION -->
+        <section id="certificate">
+
+            <div class="certificate-content">
+
+                <h2>My Certificates</h2>
+
+                <p>
+                    Berikut merupakan sertifikat dari pelatihan dan
+                    pembelajaran yang telah saya ikuti.
+                </p>
+
+                <a href="https://drive.google.com/drive/folders/1NKUcLeCxOSS7UJ-B1DAx0lyi3g7hztvy"target="_blank"rel="noopener noreferrer"class="btn-primary">Lihat Sertifikat</a>
+
+            </div>
+
+        </section>
 
         <!-- CONTACT SECTION -->
         <section id="contact">
@@ -205,8 +240,13 @@
                 Silakan hubungi saya.
             </p>
 
-            <form action="#" method="post">
+            <form action="https://formsubmit.co/saputrasatria738@gmail.com" method="POST">
 
+                <!-- Pengaturan FormSubmit -->
+                <input type="hidden" name="_subject" value="Pesan Baru dari Portfolio">
+                <input type="hidden" name="_captcha" value="true">
+
+                <!-- Input Nama -->
                 <label for="name">Nama</label>
                 <input
                     type="text"
@@ -216,6 +256,7 @@
                     required
                 >
 
+                <!-- Input Email -->
                 <label for="email">Email</label>
                 <input
                     type="email"
@@ -225,6 +266,7 @@
                     required
                 >
 
+                <!-- Input Pesan -->
                 <label for="message">Pesan</label>
                 <textarea
                     id="message"
