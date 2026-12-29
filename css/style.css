@@ -288,9 +288,18 @@ footer {
     transition: 0.3s;
 }
 
-/* EFEK HOVER */
-.social-links a:hover {
-    background-color: var(--blue);
+/* EFEK HOVER INSTAGRAM */
+.social-links a:first-child:hover {
+    background-color: #e1306c;
+    border-color: #e1306c;
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* EFEK HOVER GITHUB */
+.social-links a:last-child:hover {
+    background-color: var(--black);
+    border-color: var(--black);
     color: var(--white);
     transform: translateY(-3px);
 }
