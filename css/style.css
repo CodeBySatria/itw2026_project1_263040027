@@ -85,6 +85,10 @@ body {
 /* KONTEN TEKS HERO */
 .hero-content {
     flex: 1;
+    padding: 30px;
+    background-color: #f8fafc;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
 /* JUDUL HERO */
@@ -175,6 +179,11 @@ body {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    flex: 1;
+    padding: 30px;
+    background-color: #f8fafc;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
 /* SKILLS SECTION */
