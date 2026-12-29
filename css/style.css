@@ -132,9 +132,6 @@ body {
 /* ABOUT SECTION */
 #about {
     padding: 80px 50px;
-    display: flex;
-    align-items: center;
-    gap: 40px;
 }
 
 /* JUDUL ABOUT */
@@ -148,6 +145,21 @@ body {
     font-size: 16px;
     color: var(--gray);
     max-width: 600px;
+}
+
+/* FOTO ABOUT */
+#about img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* CONTAINER ABOUT */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
 /* SKILLS SECTION */
@@ -358,6 +370,11 @@ footer {
         align-items: flex-start;
         padding: 50px 20px;
         gap: 15px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     #about h2 {
