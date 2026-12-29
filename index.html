@@ -230,55 +230,46 @@
 
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section id="contact">
+    <!-- CONTACT SECTION -->
+        <section id="contact" class="contact">
 
-            <h2>Contact Me</h2>
+            <div class="contact-content">
+                <p class="section-label">Hubungi Saya</p>
+                <h2>Kontak Saya</h2>
+                <p>
+                    Jika Anda tertarik untuk bekerja sama atau memiliki pertanyaan,
+                    jangan ragu untuk menghubungi saya melalui formulir berikut:
+                </p>
 
-            <p>
-                Punya pertanyaan atau ingin bekerja sama?
-                Silakan hubungi saya.
-            </p>
+                <div class="contact-info">
+                    <form
+                        class="contact-form"
+                        action="https://formsubmit.co/saputrasatria738@gmail.com"
+                        method="POST">
 
-            <form action="mailto:saputrasatria738@gmail.com" method="POST" enctype="text/plain">
+                        <input type="hidden" name="_subject" value="Pesan Baru dari Portfolio">
+                        <input type="hidden" name="_captcha" value="true">
 
-                <!-- Input Nama -->
-                <label for="name">Nama</label>
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    autocomplete="name"
-                    required
-                >
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" required>
 
-                <!-- Input Email -->
-                <label for="email">Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    autocomplete="email"
-                    required
-                >
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
 
-                <!-- Input Pesan -->
-                <label for="message">Pesan</label>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    required
-                ></textarea>
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" required></textarea>
 
-                <button type="submit">Kirim Pesan</button>
+                        <button type="submit" class="btn-primary">Kirim Pesan</button>
 
-            </form>
+                    </form>
 
-            <!-- Social Media Links -->
-            <div class="social-links">
-                <a href="https://www.instagram.com/_sat.satt?lqvp=djNvdDd2Z2lmdnFo" target="_blank">Instagram</a>
-                <a href="https://github.com/CodeBySatria" target="_blank">GitHub</a>
+                </div>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://www.instagram.com/_sat.satt?lqvp=djNvdDd2Z2lmdnFo" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://github.com/CodeBySatria" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
             </div>
         </section>
 
