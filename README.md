@@ -22,7 +22,13 @@ Font: Arial, sans-serif.
 Alasan pemilihan desain: Menggunakan konsep Minimalist agar website terlihat bersih, sederhana, nyaman dibaca, dan tetap profesional(Saya tidak suka desain yang terlalu ramai).
 
 ## Kredit aset- Foto hero oleh ... dari Unsplash (link)
-
+1. about.webp dari Foto Pribadi
+2. Desain_Figma.webp dari Foto Pribadi
+3. favicon.webp dari Foto Pribadi
+4. pengalaman_kerja.webp dari Foto Pribadi
+5. profile.webp dari Foto Pribadi
+6. Web_Kasir.webp dari Foto Pribadi
+7. Web_Perpustakaan.webp dari Foto Pribadi
 
 ## AI Log                        
 1. AI digunakan sebagai alat bantu pembelajaran selama proses pembuatan website, seperti:
