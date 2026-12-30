@@ -36,6 +36,7 @@ Alasan pemilihan desain: Menggunakan konsep Minimalist agar website terlihat ber
 3. Membantu menjelaskan kesalahan kode dan cara memperbaikinya.
 4. Memberikan saran untuk memperbaiki tata letak dan tampilan responsif.
 5. Membantu memahami penggunaan elemen HTML dan selector CSS.
+6. Membantu ppembuatn Taqmpilan Responsif
 
 ## Bonus yang diklaim            
 1. Responsive Design: Website menyesuaikan tampilan pada perangkat desktop, tablet, dan smartphone.
