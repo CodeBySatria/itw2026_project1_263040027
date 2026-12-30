@@ -43,3 +43,4 @@ Alasan pemilihan desain: Menggunakan konsep Minimalist agar website terlihat ber
 2. CSS Animation dan Transition: Menggunakan efek transisi dan animasi sederhana untuk meningkatkan pengalaman pengguna.
 3. Contact Form: Menggunakan FormSubmit untuk membantu mengirim pesan melalui email.
 4. GitHub Pages: Website dipublikasikan secara online menggunakan GitHub Pages.
+5. sticky navigation
